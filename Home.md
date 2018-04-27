@@ -7,4 +7,4 @@ This wiki contains pages that document usage of the software.
 - [[Registration and Login]]
 - [[Areas]]
 - [[Topics]]
-- [[User Management]] (Not implemented)
+- [[User Management]]
