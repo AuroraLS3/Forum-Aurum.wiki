@@ -18,3 +18,12 @@ Program can then be run inside the virtual environment by starting `run.py`
 ```
 (venv) user:/Forum-Aurum$ python3 run.py
 ```
+
+### Changing to use PostGreSQL
+
+Include following parameters via environ (For example via Heroku config variables)
+
+Parameter|Value
+--|--
+HEROKU|1
+SQLALCHEMY_DATABASE_URI|Your database url
